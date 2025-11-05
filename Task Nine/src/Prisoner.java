@@ -18,6 +18,10 @@ public class Prisoner extends PrisonEntity {
         System.out.println("Sentence (years): " + sentenceYears);
     }
 
-   
+    @Override
+    public double computeValue(double parameter) {
+        double riskMultiplier = crimeType.equalsIgnoreCase("violent") ? 2.0 : 1.0;
+        return parameter * sentenceYears * riskMultiplier;
+    }
 }
 

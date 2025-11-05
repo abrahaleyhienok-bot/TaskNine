@@ -18,7 +18,10 @@ public class Warden extends PrisonEntity {
         System.out.println("Staff Supervised: " + staffSupervised);
     }
 
-    
+    @Override
+    public double computeValue(double parameter) {
+        return parameter * (experienceYears + (staffSupervised * 0.5));
+    }
 }
 
 

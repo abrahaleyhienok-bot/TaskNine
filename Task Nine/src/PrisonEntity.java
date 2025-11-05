@@ -11,6 +11,8 @@ public abstract class PrisonEntity {
 
     public abstract void displayDetails();
 
-    
+    public double computeValue(double parameter) {
+        return parameter * 1.5;
+    }
 }
 

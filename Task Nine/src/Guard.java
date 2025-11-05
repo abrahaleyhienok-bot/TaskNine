@@ -18,6 +18,9 @@ public class Guard extends PrisonEntity {
         System.out.println("Years of Service: " + yearsOfService);
     }
 
-   
+    @Override
+    public double computeValue(double parameter) {
+        return parameter / (1 + yearsOfService * 0.5);
+    }
 }
 
